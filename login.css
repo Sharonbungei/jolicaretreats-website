@@ -1,0 +1,131 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Poppins, sans-serif;
+}
+
+/* Background — Soft Pink or Gradient */
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  /* Option 1: Solid soft pastel pink */
+  background: #FAD1D1;
+
+  /* Option 2: Gradient soft candy theme */
+  /* background: linear-gradient(135deg, #A8D9E1, #FAD1D1); */
+}
+
+/* Main Login Container */
+.container {
+  width: 100%;
+  max-width: 420px;
+  padding: 20px;
+}
+
+.form-container {
+  background: #FFFFFF;                         /* white background */
+  padding: 34px;
+  border-radius: 18px;
+
+  border: 2px solid #A8E0C2;                   /* mint green soft border */
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.08);
+
+  text-align: center;
+}
+
+/* Page Title */
+h1 {
+  margin-bottom: 18px;
+  font-size: 26px;
+  color: #5A2A1C;                              /* chocolate brown text */
+}
+
+/* Toggle Buttons (Login / Sign Up) */
+.toggle-buttons {
+  display: flex;
+  margin-bottom: 20px;
+  gap: 10px;
+}
+
+.toggle-buttons button {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  background: #F2F2F2;
+  cursor: pointer;
+  font-weight: 600;
+  color: #5A2A1C;
+  transition: 0.2s;
+}
+
+/* Active tab (highlight with yellow) */
+.toggle-buttons button.active {
+  background: #FFF27F;                         /* Lemon Yellow */
+  color: #5A2A1C;
+}
+
+/* Input Styles */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input {
+  padding: 14px;
+  border: 1.5px solid #A8E0C2;                /* mint green border */
+  border-radius: 10px;
+  font-size: 15px;
+  outline: none;
+  color: #5A2A1C;                               /* chocolate brown input text */
+}
+
+input::placeholder {
+  color: #8E8E8E;                              /* light gray placeholder */
+}
+
+input:focus {
+  border-color: #FFF27F;                       /* yellow accent on focus */
+}
+
+/* Submit Buttons */
+button[type="submit"] {
+  background: #FFF27F;                         /* Lemon Yellow */
+  color: #5A2A1C;                               /* Brown text */
+  border: none;
+  padding: 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+button[type="submit"]:hover {
+  background: #ffe958;
+}
+
+/* Error & Success Messages */
+#message {
+  margin-top: 14px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.error {
+  color: #FF6B6B;                               /* Candy Red */
+}
+
+.success {
+  color: #A8E0C2;                               /* Mint Green */
+}
+
+/* Hide form */
+.hidden {
+  display: none;
+}
